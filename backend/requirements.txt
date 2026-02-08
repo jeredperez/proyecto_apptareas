@@ -1,0 +1,23 @@
+# FastAPI - Framework web moderno y rápido para construir APIs
+fastapi==0.109.0
+
+# Uvicorn - Servidor ASGI para ejecutar FastAPI
+uvicorn[standard]==0.27.0
+
+# SQLAlchemy - ORM (Object Relational Mapper) para interactuar con la base de datos
+sqlalchemy==2.0.25
+
+# Pydantic - Validación de datos y settings management
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Python-dotenv - Cargar variables de entorno desde archivo .env
+python-dotenv==1.0.0
+
+# CORS Middleware - Permitir peticiones desde el frontend
+# (Ya incluido en FastAPI, pero lo listamos para claridad)
+
+# Pytest - Para testing (opcional pero recomendado)
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0
